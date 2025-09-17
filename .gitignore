@@ -1,0 +1,14 @@
+# Archivos de compilación
+*.o
+*.out
+*.exe
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
